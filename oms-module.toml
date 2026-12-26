@@ -1,0 +1,21 @@
+manifest_schema_version = "0.1.0"
+module_id = "oms/storage-remote"
+publisher_id = "oms-dev"
+module_package_version = "0.1.0"
+rust_sdk_version = "0.1.0"
+target_triple = "x86_64-unknown-linux-gnu"
+transport = "service_endpoint"
+trust_class = "privileged_service"
+description = "Opt-in remote PostgreSQL/MySQL and Redis fenced session storage backends for OMS"
+
+[[interfaces]]
+slot = "storage"
+version_range = "^0.1.0"
+negotiated_features = [
+    "fenced_cas",
+    "sql_postgres",
+    "sql_mysql",
+    "redis_lua_cas",
+    "scoped_blobs",
+    "session_pagination",
+]
